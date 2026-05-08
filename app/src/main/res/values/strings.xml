@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OnboardingApp</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_finish">Finish</string>
+    <string name="welcome">Welcome!</string>
+</resources>
